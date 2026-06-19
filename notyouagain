@@ -1,0 +1,11 @@
+$name = Read-Host "What is your name"
+if ($name -eq "evelyn") {
+    Write-Output "Ugh, not YOU agaiinnn!"
+    Start-Sleep -Seconds 5
+    Write-Output "hh.. Okay what do you want?"
+    $reason = Read-Host "Please. Kiss me. I can't  stop thinking about you T__T"
+    Write-Output "hh just... please. leave"
+} else {
+    $name1 = Read-Host "Please, please don't be her. Hit me. Your name"
+    Write-Output "Phew. Hello $name1"
+}
